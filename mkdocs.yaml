@@ -1,0 +1,10 @@
+site_name: webhook
+site_description: A cool quarkus chatbot app
+repo_url: 
+
+plugins:
+  - techdocs-core
+
+# Note for content editors, edit only the section below
+nav:
+  - webhook Documentation: index.md
